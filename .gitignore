@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# LaTeX
+*.aux
+*.log
+*.out
+
+# Figures (except those in figures/)
+*.png
+!figures/*.png
